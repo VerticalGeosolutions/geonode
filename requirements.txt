@@ -114,7 +114,7 @@ boto3==1.21.13
 # Django Caches
 python-memcached<=1.59
 whitenoise==6.0.0
-Brotli==1.0.9
+Brotli==1.2.1
 
 # Contribs
 xmltodict<0.12.1
